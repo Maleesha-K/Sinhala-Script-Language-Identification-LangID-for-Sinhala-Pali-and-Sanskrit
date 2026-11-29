@@ -65,6 +65,18 @@ HOME_PATH = re.compile(r'(/home/|/Users/|[A-Za-z]:\\\\?Users\\\\?)[^/\\"\s]+')
 
 # ---------------------------------------------------------------- helpers
 
+def force_ipv4():
+    """Resolve hosts to IPv4 only. On networks with a broken IPv6 route to the
+    Hub, API calls otherwise hang without an error."""
+    import socket
+    original = socket.getaddrinfo
+
+    def ipv4_first(*args, **kwargs):
+        results = original(*args, **kwargs)
+        return [r for r in results if r[0] == socket.AF_INET] or results
+    socket.getaddrinfo = ipv4_first
+
+
 def base_repo(model):
     lock = config.locks()[MODELS[model][2]]
     if lock['kind'] == 'url':
@@ -270,7 +282,11 @@ def main():
     ap.add_argument('--code-url', default='', help='code link for the cards, e.g. the anonymous mirror URL')
     ap.add_argument('--forbid', default='', help='extra comma-separated terms that must not appear in uploaded text')
     ap.add_argument('--no-anonymous', dest='anonymous', action='store_false')
+    ap.add_argument('--allow-ipv6', action='store_true',
+                    help='also connect over IPv6 (default: IPv4 only, see force_ipv4)')
     args = ap.parse_args()
+    if not args.allow_ipv6:
+        force_ipv4()
 
     terms = forbidden_terms(args.forbid) if args.anonymous else []
     if args.anonymous:
