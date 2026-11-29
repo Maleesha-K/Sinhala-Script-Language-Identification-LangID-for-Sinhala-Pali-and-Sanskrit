@@ -1,0 +1,9 @@
+gold,afr_Latn,arb_Latn,ben_Beng,deu_Latn,eng_Latn,fra_Latn,hin_Deva,knc_Arab,kor_Hang,ltz_Latn,mag_Deva,mai_Deva,mar_Deva,nld_Latn,npi_Deva,oci_Latn,pli_Sinh,pol_Latn,por_Latn,san_Deva,sin_Sinh,spa_Latn,tam_Taml,ukr_Cyrl,yue_Hant
+ben_Beng,1,0,439,1,36,0,0,1,9,0,0,0,0,2,0,1,0,0,0,0,0,1,0,0,9
+deu_Latn,0,0,0,490,3,4,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,1,0
+eng_Latn,0,1,0,0,495,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+fra_Latn,0,0,0,0,1,493,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1
+hin_Deva,0,0,0,0,10,0,487,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+san_Deva,0,0,0,0,2,0,0,0,0,0,0,1,1,0,1,0,0,0,0,491,0,1,0,0,1
+sin_Sinh,0,0,0,0,29,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,469,0,0,0,0
+tam_Taml,0,0,0,0,4,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,485,0,2

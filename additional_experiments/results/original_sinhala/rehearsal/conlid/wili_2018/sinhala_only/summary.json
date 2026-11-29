@@ -1,0 +1,104 @@
+{
+  "all_rows": {
+    "n": 500,
+    "sinhala_recall": {
+      "count": 466,
+      "rate": 0.932,
+      "ci95": [
+        0.9064785429161282,
+        0.9509337866731715
+      ]
+    },
+    "false_positive_pli_Sinh": {
+      "count": 3,
+      "rate": 0.006,
+      "ci95": [
+        0.002042559297638913,
+        0.017490563810893606
+      ]
+    },
+    "false_positive_san_Sinh": {
+      "count": 1,
+      "rate": 0.002,
+      "ci95": [
+        0.000353127309584542,
+        0.011240992747195207
+      ]
+    },
+    "false_positive_pali_or_sanskrit": {
+      "count": 4,
+      "rate": 0.008,
+      "ci95": [
+        0.0031152647975077885,
+        0.020387359836901122
+      ]
+    },
+    "other_predictions": {
+      "count": 30,
+      "rate": 0.06,
+      "ci95": [
+        0.042348086000950205,
+        0.08436157830624476
+      ]
+    },
+    "top_predictions": {
+      "sin_Sinh": 466,
+      "eng_Latn": 30,
+      "pli_Sinh": 3,
+      "san_Sinh": 1
+    }
+  },
+  "unflagged_rows": {
+    "n": 470,
+    "sinhala_recall": {
+      "count": 466,
+      "rate": 0.9914893617021276,
+      "ci95": [
+        0.9783237726722759,
+        0.9966855975476457
+      ]
+    },
+    "false_positive_pli_Sinh": {
+      "count": 3,
+      "rate": 0.006382978723404255,
+      "ci95": [
+        0.00217307526907436,
+        0.01859673472650222
+      ]
+    },
+    "false_positive_san_Sinh": {
+      "count": 1,
+      "rate": 0.002127659574468085,
+      "ci95": [
+        0.0003756732805231247,
+        0.011952497146049807
+      ]
+    },
+    "false_positive_pali_or_sanskrit": {
+      "count": 4,
+      "rate": 0.00851063829787234,
+      "ci95": [
+        0.0033144024523542436,
+        0.021676227327724167
+      ]
+    },
+    "other_predictions": {
+      "count": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.008107350642071106
+      ]
+    },
+    "top_predictions": {
+      "sin_Sinh": 466,
+      "pli_Sinh": 3,
+      "san_Sinh": 1
+    }
+  },
+  "benchmark": "wili_2018",
+  "set": "sinhala_only",
+  "model": "conlid",
+  "phase": "rehearsal",
+  "seconds": 0.8
+}
