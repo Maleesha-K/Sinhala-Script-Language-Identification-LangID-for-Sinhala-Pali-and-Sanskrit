@@ -1,0 +1,57 @@
+{
+  "all_rows": {
+    "accuracy": 0.9541008276899925,
+    "macro_all": 0.9678989472216355,
+    "macro_target3": 0.9690721649484536,
+    "macro_replay8": 0.9677313446892329,
+    "n": 3987,
+    "labels_scored": 8,
+    "outside_scored_predictions": 110,
+    "accuracy_ci95": [
+      0.9470780035114121,
+      0.9608728367193379
+    ],
+    "macro_all_ci95": [
+      0.9624942208058171,
+      0.9726703042591331
+    ],
+    "macro_target3_ci95": [
+      0.9578947368421052,
+      0.9795940194259521
+    ],
+    "macro_replay8_ci95": [
+      0.9623625995663476,
+      0.9723849574684195
+    ]
+  },
+  "unflagged_rows": {
+    "accuracy": 0.981151562096566,
+    "macro_all": 0.9899789026815748,
+    "macro_target3": 1.0,
+    "macro_replay8": 0.9885473173503713,
+    "n": 3873,
+    "labels_scored": 8,
+    "outside_scored_predictions": 68,
+    "accuracy_ci95": [
+      0.9765040020655822,
+      0.9847663310095534
+    ],
+    "macro_all_ci95": [
+      0.9874451878965773,
+      0.9921015751237852
+    ],
+    "macro_target3_ci95": [
+      1.0,
+      1.0
+    ],
+    "macro_replay8_ci95": [
+      0.985651643310374,
+      0.9909732287128973
+    ]
+  },
+  "benchmark": "wili_2018",
+  "set": "original_11",
+  "model": "openlid_v3",
+  "phase": "zero_shot",
+  "seconds": 5.0
+}
