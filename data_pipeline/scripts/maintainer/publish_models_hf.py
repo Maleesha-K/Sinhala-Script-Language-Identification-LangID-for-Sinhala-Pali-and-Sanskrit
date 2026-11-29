@@ -87,7 +87,11 @@ def scrub(text, model):
 def forbidden_terms(extra):
     terms = {'/home/', '/Users/'}
     try:
-        terms.add(getpass.getuser())
+        # Generic account names (e.g. Windows "USER") are ordinary words found in
+        # tokenizer vocabularies and identify nobody; home paths are scrubbed anyway.
+        user = getpass.getuser()
+        if user.lower() not in {'user', 'admin', 'administrator', 'owner', 'root', 'pc'}:
+            terms.add(user)
     except Exception:
         pass
     try:
