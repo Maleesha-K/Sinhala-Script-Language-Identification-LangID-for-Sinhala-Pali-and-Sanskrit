@@ -1,0 +1,103 @@
+{
+  "all_rows": {
+    "n": 1012,
+    "sinhala_recall": {
+      "count": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0037816919488235174
+      ]
+    },
+    "false_positive_pli_Sinh": {
+      "count": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0037816919488235174
+      ]
+    },
+    "false_positive_san_Sinh": {
+      "count": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0037816919488235174
+      ]
+    },
+    "false_positive_pali_or_sanskrit": {
+      "count": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0037816919488235174
+      ]
+    },
+    "other_predictions": {
+      "count": 1012,
+      "rate": 1.0,
+      "ci95": [
+        0.9962183080511763,
+        0.9999999999999999
+      ]
+    },
+    "top_predictions": {
+      "hin_Sinh": 1007,
+      "el_Sinh": 4,
+      "ur_Sinh": 1
+    }
+  },
+  "unflagged_rows": {
+    "n": 1012,
+    "sinhala_recall": {
+      "count": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0037816919488235174
+      ]
+    },
+    "false_positive_pli_Sinh": {
+      "count": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0037816919488235174
+      ]
+    },
+    "false_positive_san_Sinh": {
+      "count": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0037816919488235174
+      ]
+    },
+    "false_positive_pali_or_sanskrit": {
+      "count": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0037816919488235174
+      ]
+    },
+    "other_predictions": {
+      "count": 1012,
+      "rate": 1.0,
+      "ci95": [
+        0.9962183080511763,
+        0.9999999999999999
+      ]
+    },
+    "top_predictions": {
+      "hin_Sinh": 1007,
+      "el_Sinh": 4,
+      "ur_Sinh": 1
+    }
+  },
+  "benchmark": "flores_plus",
+  "set": "sinhala_only",
+  "model": "xlmr",
+  "phase": "zero_shot",
+  "seconds": 1.4
+}

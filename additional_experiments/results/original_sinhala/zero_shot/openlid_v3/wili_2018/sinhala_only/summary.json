@@ -1,0 +1,102 @@
+{
+  "all_rows": {
+    "n": 500,
+    "sinhala_recall": {
+      "count": 470,
+      "rate": 0.94,
+      "ci95": [
+        0.9156384216937552,
+        0.9576519139990498
+      ]
+    },
+    "false_positive_pli_Sinh": {
+      "count": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.007624618530903363
+      ]
+    },
+    "false_positive_san_Sinh": {
+      "count": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.007624618530903363
+      ]
+    },
+    "false_positive_pali_or_sanskrit": {
+      "count": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.007624618530903363
+      ]
+    },
+    "other_predictions": {
+      "count": 30,
+      "rate": 0.06,
+      "ci95": [
+        0.042348086000950205,
+        0.08436157830624476
+      ]
+    },
+    "top_predictions": {
+      "sin_Sinh": 470,
+      "eng_Latn": 28,
+      "cmn_Hans": 1,
+      "xho_Latn": 1
+    }
+  },
+  "unflagged_rows": {
+    "n": 470,
+    "sinhala_recall": {
+      "count": 470,
+      "rate": 1.0,
+      "ci95": [
+        0.991892649357929,
+        1.0
+      ]
+    },
+    "false_positive_pli_Sinh": {
+      "count": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.008107350642071106
+      ]
+    },
+    "false_positive_san_Sinh": {
+      "count": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.008107350642071106
+      ]
+    },
+    "false_positive_pali_or_sanskrit": {
+      "count": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.008107350642071106
+      ]
+    },
+    "other_predictions": {
+      "count": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.008107350642071106
+      ]
+    },
+    "top_predictions": {
+      "sin_Sinh": 470
+    }
+  },
+  "benchmark": "wili_2018",
+  "set": "sinhala_only",
+  "model": "openlid_v3",
+  "phase": "zero_shot",
+  "seconds": 0.7
+}

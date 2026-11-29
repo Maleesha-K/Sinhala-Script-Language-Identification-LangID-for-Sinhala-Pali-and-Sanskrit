@@ -134,18 +134,21 @@ def model_list(args):
             if keep(m):
                 out.append((m, 'zero_shot', lambda m=m: M.load(m)))
     for phase in args.phases.split(','):
-        for m in SOTA:
+        for m in SOTA + ['xlmr']:
             d = paths.MODELS / PHASE_DIRS[phase] / m / f'seed{SEED}'
             if keep(m) and (d / 'chosen.json').exists():
                 out.append((m, phase, lambda m=m, d=d: M.load(m, d / 'best')))
-            elif keep(m):
+            elif keep(m) and m != 'xlmr':
                 print(f'SKIP {m}/{phase}: no checkpoint at {d}', flush=True)
-        if phase == 'rehearsal' and keep('xlmr'):
+        # Fall back to the legacy XLM-R adapter only when the pipeline has no XLM-R checkpoint.
+        if (paths.MODELS / PHASE_DIRS[phase] / 'xlmr' / f'seed{SEED}' / 'chosen.json').exists():
+            pass
+        elif phase == 'rehearsal' and keep('xlmr'):
             if (XLMR_ADAPTER / 'adapter_config.json').exists():
                 out.append(('xlmr', 'rehearsal', load_xlmr_adapter))
             else:
                 print(f'SKIP xlmr/rehearsal: no adapter at {XLMR_ADAPTER}', flush=True)
-        if phase == 'target_only' and keep('xlmr'):
+        elif phase == 'target_only' and keep('xlmr'):
             print('SKIP xlmr/target_only: no target-only XLM-R checkpoint is saved '
                   '(models/finetuned/xlm-roberta-base-langid-no-rehearsal is empty)', flush=True)
     if args.with_baselines:

@@ -1,0 +1,57 @@
+{
+  "all_rows": {
+    "accuracy": 1.0,
+    "macro_all": 1.0,
+    "macro_target3": 1.0,
+    "macro_replay8": 1.0,
+    "n": 100,
+    "labels_scored": 2,
+    "outside_scored_predictions": 0,
+    "accuracy_ci95": [
+      1.0,
+      1.0
+    ],
+    "macro_all_ci95": [
+      1.0,
+      1.0
+    ],
+    "macro_target3_ci95": [
+      1.0,
+      1.0
+    ],
+    "macro_replay8_ci95": [
+      1.0,
+      1.0
+    ]
+  },
+  "unflagged_rows": {
+    "accuracy": 1.0,
+    "macro_all": 1.0,
+    "macro_target3": 1.0,
+    "macro_replay8": 1.0,
+    "n": 100,
+    "labels_scored": 2,
+    "outside_scored_predictions": 0,
+    "accuracy_ci95": [
+      1.0,
+      1.0
+    ],
+    "macro_all_ci95": [
+      1.0,
+      1.0
+    ],
+    "macro_target3_ci95": [
+      1.0,
+      1.0
+    ],
+    "macro_replay8_ci95": [
+      1.0,
+      1.0
+    ]
+  },
+  "benchmark": "flores_plus",
+  "set": "original_11",
+  "model": "xlmr",
+  "phase": "rehearsal",
+  "seconds": 0.5
+}
