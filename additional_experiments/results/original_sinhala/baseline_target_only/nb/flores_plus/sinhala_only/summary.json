@@ -1,0 +1,101 @@
+{
+  "all_rows": {
+    "n": 1012,
+    "sinhala_recall": {
+      "count": 1007,
+      "rate": 0.9950592885375494,
+      "ci95": [
+        0.9884863901883453,
+        0.9978878634354481
+      ]
+    },
+    "false_positive_pli_Sinh": {
+      "count": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0037816919488235174
+      ]
+    },
+    "false_positive_san_Sinh": {
+      "count": 5,
+      "rate": 0.004940711462450593,
+      "ci95": [
+        0.002112136564551919,
+        0.011513609811654765
+      ]
+    },
+    "false_positive_pali_or_sanskrit": {
+      "count": 5,
+      "rate": 0.004940711462450593,
+      "ci95": [
+        0.002112136564551919,
+        0.011513609811654765
+      ]
+    },
+    "other_predictions": {
+      "count": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0037816919488235174
+      ]
+    },
+    "top_predictions": {
+      "sin_Sinh": 1007,
+      "san_Sinh": 5
+    }
+  },
+  "unflagged_rows": {
+    "n": 1012,
+    "sinhala_recall": {
+      "count": 1007,
+      "rate": 0.9950592885375494,
+      "ci95": [
+        0.9884863901883453,
+        0.9978878634354481
+      ]
+    },
+    "false_positive_pli_Sinh": {
+      "count": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0037816919488235174
+      ]
+    },
+    "false_positive_san_Sinh": {
+      "count": 5,
+      "rate": 0.004940711462450593,
+      "ci95": [
+        0.002112136564551919,
+        0.011513609811654765
+      ]
+    },
+    "false_positive_pali_or_sanskrit": {
+      "count": 5,
+      "rate": 0.004940711462450593,
+      "ci95": [
+        0.002112136564551919,
+        0.011513609811654765
+      ]
+    },
+    "other_predictions": {
+      "count": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0037816919488235174
+      ]
+    },
+    "top_predictions": {
+      "sin_Sinh": 1007,
+      "san_Sinh": 5
+    }
+  },
+  "benchmark": "flores_plus",
+  "set": "sinhala_only",
+  "model": "nb",
+  "phase": "baseline_target_only",
+  "seconds": 0.2
+}
