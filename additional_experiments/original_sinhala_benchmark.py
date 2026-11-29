@@ -4,8 +4,7 @@ Why: stage 02 of the pipeline builds hybrid eval sets in which each
 benchmark's own Sinhala-script rows (FLORES+ devtest `sin_Sinh`, WiLI-2018
 `sin`) are replaced by our target test split. So the published results never
 show how the fine-tuned models treat contemporary Sinhala from those
-benchmarks, in particular whether they now mislabel it as Pali or Sanskrit
-(reviewer BQqe-W1 / sCoZ-W1 / pqve-W3).
+benchmarks, in particular whether they now mislabel it as Pali or Sanskrit.
 
 This script is completely separate from the pipeline. It only READS from
 data_pipeline/ (cleaned benchmark files, target splits, model checkpoints)

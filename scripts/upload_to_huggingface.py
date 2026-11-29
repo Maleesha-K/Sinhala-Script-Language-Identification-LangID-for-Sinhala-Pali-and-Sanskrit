@@ -75,8 +75,7 @@ print(prediction)  # 'pi' (Pali)
 ```
 
 ## Repository & Research
-- **GitHub**: [Sinhala-Script-Language-Identification-LangID-for-Sinhala-Pali-and-Sanskrit](https://github.com/Maleesha-K/Sinhala-Script-Language-Identification-LangID-for-Sinhala-Pali-and-Sanskrit)
-- **Research**: University of Moratuwa, Department of Computer Science & Engineering.
+- **Code**: released with the paper.
 """
 
 def main():

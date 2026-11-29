@@ -12,8 +12,7 @@ When stage 02 builds the hybrid eval sets, it **replaces** each benchmark's own
 Sinhala rows with our target test split. The replaced rows are FLORES+ devtest
 `sin_Sinh` (1,012) and WiLI-2018 `sin` (500); CommonLID has none. The paper therefore
 never shows how the fine-tuned models handle the benchmarks' contemporary Sinhala.
-This script scores them on those original rows. It addresses reviewer comments
-BQqe-W1, sCoZ-W1 and pqve-W3 (see `data_pipeline/docs/REVIEWS_GROUPED_5402.md`).
+This script scores them on those original rows.
 
 Evaluation sets per benchmark, extracted from `data_pipeline/datasets/hybrid_benchmark/<b>/clean.jsonl`
 using stage 02's own selection rule (scored labels only, ambiguous texts dropped).

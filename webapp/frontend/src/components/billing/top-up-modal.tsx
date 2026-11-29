@@ -79,7 +79,7 @@ export function TopUpModal({ open, onOpenChange, onSuccess }: TopUpModalProps) {
   const [cardNumber, setCardNumber] = useState("4111 •••• •••• 1111");
   const [cardExpiry, setCardExpiry] = useState("12 / 28");
   const [cardCvv, setCardCvv] = useState("123");
-  const [cardHolder, setCardHolder] = useState("Maleesha Kumarasinghe");
+  const [cardHolder, setCardHolder] = useState("Test User");
   const [walletPhone, setWalletPhone] = useState("077 123 4567");
   const [walletType, setWalletType] = useState("eZ Cash");
   const [selectedBank, setSelectedBank] = useState("Sampath Vishwa");

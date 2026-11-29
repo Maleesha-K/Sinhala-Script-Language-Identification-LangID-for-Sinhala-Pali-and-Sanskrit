@@ -1006,7 +1006,7 @@ npx playwright show-trace path/to/trace.zip
 
 ## 5. Stress & Performance Testing
 
-For a complete guide to our Docker-based Locust testing infrastructure, see the dedicated README at [`webapp/testing/stress/README.md`](file:///home/vihanga/Desktop/programming/Sinhala-Script-Language-Identification-LangID-for-Sinhala-Pali-and-Sanskrit/webapp/testing/stress/README.md).
+For a complete guide to our Docker-based Locust testing infrastructure, see the dedicated README at [`webapp/testing/stress/README.md`](stress/README.md).
 
 ### 5.1 Prerequisites & Setup
 

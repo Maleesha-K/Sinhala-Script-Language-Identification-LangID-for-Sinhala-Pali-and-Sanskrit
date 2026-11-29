@@ -66,7 +66,7 @@ Add swap as a safety net on any size (`fallocate -l 4G /swapfile && chmod 600
 ### 3. Get the code and the models
 
 ```bash
-git clone https://github.com/Maleesha-K/Sinhala-Script-Language-Identification-LangID-for-Sinhala-Pali-and-Sanskrit.git langid
+git clone <repository-url> langid
 cd langid
 ```
 
