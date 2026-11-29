@@ -72,12 +72,17 @@ def base_repo(model):
     return lock['repo_id'], lock.get('revision')
 
 
-def scrub(text, model):
+def scrub(text, model, with_revision=False):
     """Replace local base-checkpoint paths with the base repo id, then any
-    remaining home-directory path prefix with `~`."""
+    remaining home-directory path prefix with `~`. Files that a loader reads
+    (e.g. XLM-R's lidpipe_labels.json `base`, PEFT's adapter_config.json) get the
+    bare repo id, which `from_pretrained` accepts; the selection record keeps
+    `repo@revision`."""
     repo, ref = base_repo(model)
     def base_path(m):
-        return f'{repo}@{ref}' if repo else ref
+        if not repo:
+            return ref
+        return f'{repo}@{ref}' if with_revision else repo
     # A JSON string value that is a local path into a HF cache or pretrained dir -> base id.
     text = re.sub(r'"(?:/|[A-Za-z]:\\\\)[^"]*(?:huggingface[^"]*|models[/\\\\]+pretrained[^"]*)"',
                   lambda m: json.dumps(base_path(m)), text)
@@ -221,7 +226,7 @@ def collect(model, phase, seed, anonymous, terms, code_url, licence_of):
     best = d / 'best'
     if not (d / 'chosen.json').exists() or not best.is_dir():
         return None, f'no checkpoint at {d}'
-    chosen = json.loads(scrub((d / 'chosen.json').read_text(encoding='utf-8'), model))
+    chosen = json.loads(scrub((d / 'chosen.json').read_text(encoding='utf-8'), model, with_revision=True))
     scores = {}
     for key, _ in EVAL_SETS:
         p = paths.RESULTS / results_dir / model / key / 'summary.json'
