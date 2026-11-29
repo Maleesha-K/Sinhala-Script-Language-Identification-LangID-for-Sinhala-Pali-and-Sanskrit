@@ -103,6 +103,7 @@ Open every printed link in a private browser window and check that:
 | `--forbid` | none | extra comma-separated terms that must not appear in uploaded text |
 | `--private` | off | create private repos; reviewers cannot open these |
 | `--no-anonymous` | off | turn off path scrubbing and the anonymity scan (for the camera-ready release) |
+| `--allow-ipv6` | off | also connect over IPv6. By default the script uses IPv4 only, because on networks with a broken IPv6 route to the Hub, API calls hang without an error |
 
 ## Anonymity safeguards
 
