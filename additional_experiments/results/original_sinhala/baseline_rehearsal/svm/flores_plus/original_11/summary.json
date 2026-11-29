@@ -1,0 +1,57 @@
+{
+  "all_rows": {
+    "accuracy": 0.9979139218269653,
+    "macro_all": 0.9979137379806046,
+    "macro_target3": 1.0,
+    "macro_replay8": 0.9976529552281801,
+    "n": 9108,
+    "labels_scored": 9,
+    "outside_scored_predictions": 0,
+    "accuracy_ci95": [
+      0.9969257795344751,
+      0.998792270531401
+    ],
+    "macro_all_ci95": [
+      0.996894769976058,
+      0.998768875923044
+    ],
+    "macro_target3_ci95": [
+      1.0,
+      1.0
+    ],
+    "macro_replay8_ci95": [
+      0.9965066162230652,
+      0.9986149854134244
+    ]
+  },
+  "unflagged_rows": {
+    "accuracy": 0.997913692763808,
+    "macro_all": 0.9979126866343765,
+    "macro_target3": 1.0,
+    "macro_replay8": 0.9976517724636735,
+    "n": 9107,
+    "labels_scored": 9,
+    "outside_scored_predictions": 0,
+    "accuracy_ci95": [
+      0.997032502470627,
+      0.9987921379158888
+    ],
+    "macro_all_ci95": [
+      0.997003740975926,
+      0.9987879541044332
+    ],
+    "macro_target3_ci95": [
+      1.0,
+      1.0
+    ],
+    "macro_replay8_ci95": [
+      0.9966292085979168,
+      0.9986364483674873
+    ]
+  },
+  "benchmark": "flores_plus",
+  "set": "original_11",
+  "model": "svm",
+  "phase": "baseline_rehearsal",
+  "seconds": 3.6
+}

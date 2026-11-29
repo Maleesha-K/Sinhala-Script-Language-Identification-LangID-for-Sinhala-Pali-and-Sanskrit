@@ -1,0 +1,101 @@
+{
+  "all_rows": {
+    "n": 1012,
+    "sinhala_recall": {
+      "count": 1008,
+      "rate": 0.9960474308300395,
+      "ci95": [
+        0.989881157697102,
+        0.9984619068121678
+      ]
+    },
+    "false_positive_pli_Sinh": {
+      "count": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0037816919488235174
+      ]
+    },
+    "false_positive_san_Sinh": {
+      "count": 4,
+      "rate": 0.003952569169960474,
+      "ci95": [
+        0.001538093187832149,
+        0.0101188423028979
+      ]
+    },
+    "false_positive_pali_or_sanskrit": {
+      "count": 4,
+      "rate": 0.003952569169960474,
+      "ci95": [
+        0.001538093187832149,
+        0.0101188423028979
+      ]
+    },
+    "other_predictions": {
+      "count": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0037816919488235174
+      ]
+    },
+    "top_predictions": {
+      "sin_Sinh": 1008,
+      "san_Sinh": 4
+    }
+  },
+  "unflagged_rows": {
+    "n": 1012,
+    "sinhala_recall": {
+      "count": 1008,
+      "rate": 0.9960474308300395,
+      "ci95": [
+        0.989881157697102,
+        0.9984619068121678
+      ]
+    },
+    "false_positive_pli_Sinh": {
+      "count": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0037816919488235174
+      ]
+    },
+    "false_positive_san_Sinh": {
+      "count": 4,
+      "rate": 0.003952569169960474,
+      "ci95": [
+        0.001538093187832149,
+        0.0101188423028979
+      ]
+    },
+    "false_positive_pali_or_sanskrit": {
+      "count": 4,
+      "rate": 0.003952569169960474,
+      "ci95": [
+        0.001538093187832149,
+        0.0101188423028979
+      ]
+    },
+    "other_predictions": {
+      "count": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0037816919488235174
+      ]
+    },
+    "top_predictions": {
+      "sin_Sinh": 1008,
+      "san_Sinh": 4
+    }
+  },
+  "benchmark": "flores_plus",
+  "set": "sinhala_only",
+  "model": "nb",
+  "phase": "baseline_rehearsal",
+  "seconds": 0.1
+}

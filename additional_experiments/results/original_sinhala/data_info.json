@@ -1,0 +1,22 @@
+{
+  "flores_plus": {
+    "original_target_label_rows": {
+      "sin_Sinh": 1012
+    },
+    "flagged_rows": 0,
+    "flag_counts": {},
+    "replay_rows": 8096,
+    "exact_text_overlap_with_target_splits": {}
+  },
+  "wili_2018": {
+    "original_target_label_rows": {
+      "sin_Sinh": 500
+    },
+    "flagged_rows": 30,
+    "flag_counts": {
+      "wrong_script": 30
+    },
+    "replay_rows": 3487,
+    "exact_text_overlap_with_target_splits": {}
+  }
+}

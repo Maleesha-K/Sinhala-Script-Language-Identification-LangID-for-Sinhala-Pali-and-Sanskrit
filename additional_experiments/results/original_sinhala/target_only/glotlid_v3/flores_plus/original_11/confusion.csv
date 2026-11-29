@@ -1,0 +1,10 @@
+gold,acm_Arab,aeb_Arab,anp_Deva,arb_Arab,ars_Arab,ary_Arab,arz_Arab,ben_Beng,bho_Deva,deu_Latn,eng_Latn,fra_Latn,hin_Deva,mni_Beng,san_Deva,sin_Sinh,tam_Taml
+arb_Arab,16,7,0,881,33,56,19,0,0,0,0,0,0,0,0,0,0
+ben_Beng,0,0,0,0,0,0,0,1011,0,0,0,0,0,1,0,0,0
+deu_Latn,0,0,0,0,0,0,0,0,0,1012,0,0,0,0,0,0,0
+eng_Latn,0,0,0,0,0,0,0,0,0,0,1012,0,0,0,0,0,0
+fra_Latn,0,0,0,0,0,0,0,0,0,0,0,1012,0,0,0,0,0
+hin_Deva,0,0,2,0,0,0,0,0,2,0,0,0,1008,0,0,0,0
+san_Deva,0,0,0,0,0,0,0,0,0,0,0,0,10,0,1002,0,0
+sin_Sinh,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1012,0
+tam_Taml,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1012
